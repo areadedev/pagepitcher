@@ -1,4 +1,5 @@
 # Structure explained:
+
 "app/"      ->   main application code and functionality
 
 "lib/"      ->   external libraries and code
@@ -13,18 +14,20 @@ Readme.md   ->   project documentation, setup instructions and notes
 
 
 # Simple stack:
+
 Backend: PHP
 
 Database: SQLite
 
 Frontend: HTML, CSS, JavaScript
 
-Server: Nginx on Ubuntu
+Server: Nginx on Ubuntu (to be decicded)
 
-Payments: Stripe
+Payments: Stripe (to be decided)
 
 
 # Guiding philosophy:
+
 No framework: Plain PHP instead of Laravel
 
 Minimal dependencies: Only add libraries when necessary
