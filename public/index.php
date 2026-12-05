@@ -1,2 +1,2 @@
 <?php
-// entry point for incoming website requests
+// single entry point for incoming website requests (the routing)
