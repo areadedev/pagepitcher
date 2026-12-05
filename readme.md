@@ -1,3 +1,42 @@
+# starting PHP app locally
+ 
+1. Start server
+
+In the app root directory, run the following command:
+
+```bash
+php -S localhost:8000 -t public public/index.php
+```
+
+- php -S starts PHP's built-in web server.
+- localhost:8000 runs it on port 8000.
+- -t public tells PHP that your public folder is the document root and all routes go through public/index.php
+
+
+2. Open your browser
+
+- Navigate to http://localhost:8000
+- public/index.php will be executed
+
+
+3. Close server
+
+- Press control + c to stop the server 
+
+
+# Development workflow
+
+1. Write code in VS Code
+
+2. Run PHP server in Terminal
+
+3. View your app in the browser
+
+4. Refresh browser to see changes
+
+5. Commit changes with Git
+
+
 # Structure explained:
 
 "app/"      ->   main application code and functionality
