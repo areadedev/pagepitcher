@@ -16,7 +16,7 @@ switch ($route_req) {
         echo "about";
         break;
     
-    case '/privacy':
+    case '/privacy-policy':
         echo "privacy policy";
         break;
     
