@@ -5,7 +5,7 @@ $route_req = $_SERVER['REQUEST_URI'];
 
 switch ($route_req) {
     case '/':
-        echo "home";
+        require __DIR__ . "/home.php";
         break;
     
     case '/proposal':
