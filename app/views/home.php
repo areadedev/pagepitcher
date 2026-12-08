@@ -20,7 +20,7 @@
 
         <p>Built specifically for WordPress freelancers and developers.</p>
 
-        <a href="<?php echo __DIR__ . '/beta-tester'; ?>">Get free beta access today and start creating your first proposals.</a>
+        <a href="/beta">Get free beta access today and start creating your first proposals.</a>
 
     </section>
 </main>

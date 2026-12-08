@@ -7,7 +7,11 @@ switch ($route_req) {
     case '/':
         require __DIR__ . "/home.php";
         break;
-    
+
+    case '/beta':
+        require __DIR__ . "/beta.php";
+        break;
+
     case '/proposal':
         echo "proposal";
         break;
@@ -21,7 +25,8 @@ switch ($route_req) {
         break;
     
     default:
-        echo "404 - page not found.";
+        echo "404 - page not found.<br>";
+        echo "<a href='/'>Home.</a>";
         break;
 }
 
