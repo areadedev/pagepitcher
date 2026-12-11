@@ -2,7 +2,7 @@
 // the html of the beta tester signup page
 ?>
 
-<h1>Become a PagePitcher founding user</h1>
+<h1 id="test">Become a PagePitcher founding user</h1>
 
 <h2>Create better WordPress proposals. For free.</h2>
 
