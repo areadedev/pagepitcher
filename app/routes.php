@@ -1,8 +1,11 @@
-<?php
+<?php // routing logic
 
-// Router
-$route_req = $_SERVER['REQUEST_URI'];
+// Browser path request:
+// - Stripped of query params with parse_url() to avoid 
+//   e.g. /beta?source=google&ref=homepage which will serve 404 instead of /beta
+$route_req = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
+// Router switch
 switch ($route_req) {
     case '/':
         require __DIR__ . "/home.php";
@@ -29,5 +32,3 @@ switch ($route_req) {
         echo "<a href='/'>Home.</a>";
         break;
 }
-
-
