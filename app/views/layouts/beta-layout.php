@@ -8,5 +8,3 @@ require $view;
 
 // Render footer
 require __DIR__ . "/../partials/footer.php"; 
-
-?>

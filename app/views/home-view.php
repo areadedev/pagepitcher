@@ -1,14 +1,4 @@
-<?php
-// the HTML for the homepage, logic handled by app/home.php
-?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagepitcher.com - dedicated WordPress proposals</title>
-</head>
-<body>
+<?php // the HTML for the homepage, logic handled by app/home.php ?>
 
 <main>
     <section class="hero">
@@ -24,6 +14,3 @@
 
     </section>
 </main>
-
-</body>
-</html>

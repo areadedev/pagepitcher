@@ -1,3 +1,29 @@
- html {
+/* CSS reset */
+@import url('reset.css');
+
+
+/* Main styling */
+html {
     font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+}
+
+header {
+    width: 100vw;
+    background-color: cadetblue;
+    min-height: 50px;
+}
+
+footer {
+    position: absolute;
+    bottom: 0px;
+    width: 100vw;
+    background-color: cadetblue;
+}
+
+main {
+    padding: 0 50px;
 }

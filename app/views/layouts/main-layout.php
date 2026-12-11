@@ -1,4 +1,10 @@
-<?php
-// Main page template that (nearly) all pages share (header, footer, nav etc.)
-// auth will have it's own template, since it won't have the header and footer.
-// <html>, <head>, <body>
+<?php // Main page template
+
+// Render header
+require __DIR__ . "/../partials/header.php";
+
+// Render path to beta-view.php through beta.php  
+require $view; 
+
+// Render footer
+require __DIR__ . "/../partials/footer.php"; 

@@ -1,6 +1,4 @@
-<?php
-// the html of the beta tester signup page
-?>
+<?php // the html of the beta tester signup page, handled by beta.php ?>
 
 <h1 id="test">Become a PagePitcher founding user</h1>
 
