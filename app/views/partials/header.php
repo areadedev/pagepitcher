@@ -11,5 +11,13 @@
 </head>
 <body>
 <header>
-    <p>pagepitcher</p>
+    <div id="header-content-wrapper">
+        <div id="logo"><p>PagePitcher</p></div>
+        <ul id="links">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Blog</a></li>
+        </ul>
+    </div>
+    
 </header>

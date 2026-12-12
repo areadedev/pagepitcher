@@ -9,12 +9,41 @@ html {
 
 body {
     min-height: 100vh;
+    background-color: lightblue;
 }
 
 header {
     width: 100vw;
-    background-color: cadetblue;
-    min-height: 50px;
+    background-color: #fff;
+
+    #header-content-wrapper {
+        max-width: 1200px;
+        margin-left: calc((100vw - 1200px)/2);
+        display: flex;
+        padding: 20px;
+
+        #logo {
+            color: #000;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+        
+        #links {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            list-style: none;
+
+            li {
+                padding: 0 10px;
+                a {
+                    color: #000;
+                    text-decoration: none;
+                    font-weight: bold;
+                }
+            }
+        }
+    }
 }
 
 footer {
