@@ -3,10 +3,9 @@
 <main>
     <section class="hero">
 
-        <h1>PagePitcher</h1>
-        <h2>WordPress proposals, without the guesswork.</h2>
+        <h1>Create professional WordPress proposals in minutes.</h1>
 
-        <p>Create professional WordPress website proposals with clearly defined deliverables, development scope, exclusions and pricing.</p>
+        <h2>Win more projects and avoid unpaid scope creep with clear, tailored proposals for your clients.</h2>
 
         <p>Built specifically for WordPress freelancers and developers.</p>
 

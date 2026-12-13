@@ -12,7 +12,10 @@
 <body>
 <header>
     <div id="header-content-wrapper">
-        <div id="logo"><p>PagePitcher</p></div>
+        <a id="logo" href="/">
+            <img src="/assets/images/logo.png" alt="paper plane logo">
+            <p>PagePitcher</p>
+        </a>
         <ul id="links">
             <li><a href="#">Features</a></li>
             <li><a href="#">FAQ</a></li>
