@@ -1,6 +1,6 @@
 <?php // the HTML for the homepage, logic handled by app/home.php ?>
 
-<main>
+<main class="container-center">
     <section class="hero">
 
         <h1>Create professional WordPress proposals in minutes.</h1>

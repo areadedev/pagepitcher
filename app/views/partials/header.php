@@ -11,7 +11,7 @@
 </head>
 <body>
 <header>
-    <div id="header-content-wrapper">
+    <div class="container-center" id="header-content-wrapper">
         <a id="logo" href="/">
             <img src="/assets/images/logo.png" alt="paper plane logo">
             <p>PagePitcher</p>
