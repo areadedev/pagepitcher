@@ -4,6 +4,7 @@
 /* Global variables */
 :root {
     --max-page-width: 1100px;
+    --universal-blue: #015CF3;
 }
 
 /* HELPERS */
@@ -97,7 +98,7 @@ main {
     }
     #link-btn {
         display: inline-block;
-        background-color: #015CF3;
+        background-color: var(--universal-blue);
         padding: 10px 24px 12px 24px;
         border-radius: 22px;
         color: white;
