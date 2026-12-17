@@ -19,7 +19,7 @@
         </div>
     </section>
 
-    <section id="selling-points-home" class="flex-container flex-space-around">
+    <section id="selling-points-home" class="flex-container">
         <div>
             <img src="/assets/images/fast.png" alt="">
             <h2>Create proposals fast</h2>
