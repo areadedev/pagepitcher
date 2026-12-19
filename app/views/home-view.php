@@ -52,7 +52,7 @@
         </div>
     </section>
 
-    <section id="cta-box-bottom" class="">
+    <section id="cta-box-bottom" class="margin-bottom">
         <h2>Ready to pitch your next project</h2>
         <p>Join our beta and be among the first to try PagePitcher.</p>
         <a class="link-btn" href="/beta">Start for free &#10132;</a>
