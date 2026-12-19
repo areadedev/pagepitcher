@@ -26,7 +26,19 @@ switch ($route_req) {
     case '/privacy-policy':
         echo "privacy policy";
         break;
-    
+
+    case '/features':
+        echo "";
+        break;
+        
+    case '/faq':
+        echo "privacy policy";
+        break;        
+
+    case '/blog':
+        echo "privacy policy";
+        break;
+
     default:
         echo "404 - page not found.<br>";
         echo "<a href='/'>Home.</a>";
