@@ -2,7 +2,26 @@
 
 <main class="container-center">
 
-    <h1 id="test">Become a PagePitcher founding user</h1>
+    <p class="txt-tag-btn-style">BETA</p>
+    <div id="beta-content" class="flex-container">
+        <div>
+            <h1>WordPress proposals, <span class="highlight-text">without the guesswork.</span></h1>
+        </div>
+        <div>
+            <form action="">
+                <h2>Join the beta!</h2>
+                <p>Be amoing the first to try PagePitcher and help shape the product. It's completely free.</p>
+                <input type="email" name="@" id="">
+                <input type="button" value="click">
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- <h1 id="test">Become a PagePitcher founding user</h1>
 
     <h2>Create better WordPress proposals. For free.</h2>
 
@@ -27,6 +46,6 @@
 
     <p>Join the founding users and create your first WordPress proposal for free.</p>
 
-    <h2>No credit card required.</h2>
+    <h2>No credit card required.</h2> -->
 
 </main>
