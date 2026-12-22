@@ -94,8 +94,12 @@
 }
 
 /* Main styling */
+html {
+    min-height: 100vh;
+}
+
 body {
-    /* min-height: 100vh; */
+    
     width: 100%;
     padding: 0 10px;
     background-color: #fff;
@@ -133,7 +137,7 @@ header {
 
 main {
     padding: 50px 0px;
-    background-color: #E7EEFD;
+
 }
 
 #banner-home {
