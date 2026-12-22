@@ -1,1 +1,2 @@
 .DS_Store
+resources/*.{jpg,jpeg,png,gif,webp,svg}
