@@ -59,6 +59,14 @@
     }
 }
 
+.txt-tag-btn-style {
+    background-color: var(--light-blue);
+    color: var(--dark-blue);
+    padding: 10px 24px 12px 24px;
+    border-radius: 22px;
+    font-size: 0.9rem;
+}
+
 .logo {
     color: #000;
     font-weight: bold;
@@ -95,11 +103,11 @@
 
 /* Main styling */
 html {
-    min-height: 100vh;
+    height: 100%;
 }
 
 body {
-    
+    height: 100%;
     width: 100%;
     padding: 0 10px;
     background-color: #fff;
@@ -137,7 +145,7 @@ header {
 
 main {
     padding: 50px 0px;
-
+    min-height: 100%;
 }
 
 #banner-home {
@@ -209,8 +217,10 @@ main {
 
 footer {
     background-color: white;
-    div {
+    & > div:first-child {
+        padding: 30px 0;
         align-items: center;
+        border-top: solid 2px rgb(242,242,242);
     }
     #some {
         a {

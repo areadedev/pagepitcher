@@ -1,6 +1,6 @@
 <?php // HTML for the footer ?>
 <footer>
-    <div class="container-center flex-container margin-bottom flex-space-between">
+    <div class="container-center flex-container flex-space-between">
 
         <div>
             <a class="logo" href="/">
