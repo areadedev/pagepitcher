@@ -9,10 +9,12 @@
         </div>
         <div>
             <form action="">
-                <h2>Join the beta!</h2>
+                <h2>Join the beta</h2>
                 <p>Be amoing the first to try PagePitcher and help shape the product. It's completely free.</p>
-                <input type="email" name="@" id="">
-                <input type="button" value="click">
+                <div id="email-input-wrapper">
+                    <input type="email" name="email" id="betaemail" placeholder="Your email address">
+                </div>    
+                <input type="button" value="Sign up for beta now">
             </form>
         </div>
     </div>
