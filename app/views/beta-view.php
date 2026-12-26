@@ -3,18 +3,42 @@
 <main class="container-center">
 
     <p class="txt-tag-btn-style">BETA</p>
-    <div id="beta-content" class="flex-container">
-        <div>
+    
+    <div class="flex-container">
+    
+        <div id="beta-content">
             <h1>WordPress proposals, <span class="highlight-text">without the guesswork.</span></h1>
         </div>
-        <div>
+        
+        <div id="beta-form-wrapper">
             <form action="">
                 <h2>Join the beta</h2>
                 <p>Be amoing the first to try PagePitcher and help shape the product. It's completely free.</p>
-                <div id="email-input-wrapper">
-                    <input type="email" name="email" id="betaemail" placeholder="Your email address">
-                </div>    
+                <div id="name-input-wrapper" class="input-wrapper">
+                    <input type="text" name="name" id="name" placeholder="Your name">
+                </div>
+                <div id="email-input-wrapper" class="input-wrapper">
+                    <input type="email" name="email" id="email" placeholder="Your email address">
+                </div>
+                <div id="url-input-wrapper" class="input-wrapper">
+                    <input type="url" name="url" id="url" placeholder="Website or portfolio">
+                </div>
+                <div id="proposal-input-wrapper">
+                    <p>How do you currently create proposals?</p>
+                    <input type="radio" id="word/gdocs" name="proposal_types" value="word/gdocs">
+                    <label for="word/gdocs">Word/Google Docs</label><br>
+
+                    <input type="radio" id="software" name="proposal_types" value="software">
+                    <label for="software">Dedicated proposal software</label><br>
+
+                    <input type="radio" id="PDF/customtemplate" name="proposal_types" value="PDF/customtemplate">
+                    <label for="PDF/customtemplate">PDF/Custom template</label><br>
+
+                    <input type="radio" id="email/somethingelse" name="proposal_types" value="email/somethingelse">
+                    <label for="email/somethingelse">Email/something else</label><br>
+                </div>
                 <input type="button" value="Sign up for beta now">
+                <p class="no-payment-req">- No payment required. Early access is free -</p>
             </form>
         </div>
     </div>
